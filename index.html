@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gabriel Perry — Mechanical Engineering</title>
+<meta name="description" content="Mechanical engineering projects by Gabriel Perry at Cal Poly Pomona. Explore the RoboArm V2 torque study and a tracked wheelchair attachment.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#181a1c;--paper:#f6f6f2}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.55 Arial,Helvetica,sans-serif}
+main,header,footer{width:min(88%,1320px);margin:auto}
+header,nav,footer{display:flex;align-items:center;gap:22px}
+header{min-height:76px;justify-content:flex-end}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover{text-decoration:underline;text-underline-offset:.24em}
+nav{font-size:15px;font-weight:bold;gap:36px}
+.hero,article,#about{display:grid;grid-template-columns:44% 52%;justify-content:space-between;align-items:center}
+.hero{grid-template-columns:54% 41%;padding:clamp(44px,5.5vw,82px) 0}
+.hero p{margin:0;text-wrap:pretty}
+.hero .link{margin-top:22px}
+dt,.tag{font:600 12px/1.5 'Courier New',monospace;letter-spacing:1.1px;text-transform:uppercase}
+h1,h2,h3{letter-spacing:-.064em;line-height:.96;margin:0}
+h1{font-size:clamp(58px,7.3vw,110px)}
+p{color:#515555;max-width:45ch}
+.hero p{font-size:clamp(17px,1.45vw,22px);max-width:38ch}
+.link{display:inline-block;width:fit-content;padding:10px 0;font-size:15px;font-weight:bold;margin-top:22px;text-decoration:underline;text-underline-offset:.24em}
+img{display:block;width:100%;mix-blend-mode:multiply;object-fit:contain}
+#work,#about{scroll-margin-top:28px}
+h2{font-size:clamp(40px,4.6vw,72px)}
+h3{font-size:clamp(35px,3.4vw,58px);margin:18px 0}
+article{padding:60px 0;grid-template-columns:47% 47%;align-items:start}
+.gallery{min-width:0}
+.gallery-track{
+  display:grid;
+  grid-auto-flow:column;
+  grid-auto-columns:100%;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  scrollbar-width:thin;
+}
+.gallery-track figure{min-width:0;margin:0;scroll-snap-align:start}
+.gallery-track img{aspect-ratio:1.45}
+.gallery-track figcaption{padding:8px 0;color:#515555;font-size:14px}
+.gallery-controls:not([hidden]){
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-top:4px;
+}
+.gallery-controls button{
+  background:none;
+  border:0;
+  color:var(--ink);
+  cursor:pointer;
+  font:600 14px Arial,Helvetica,sans-serif;
+  padding:10px 0;
+}
+.gallery-controls button:hover{text-decoration:underline;text-underline-offset:.24em}
+.gallery-controls button[aria-disabled="true"]{color:#626763;cursor:default;text-decoration:none}
+.gallery-count{color:#515555;font-size:14px;font-variant-numeric:tabular-nums}
+.tag{color:#515555}
+dl{display:flex;justify-content:space-between;gap:12px;margin:26px 0}
+#roboarm p{max-width:57ch;text-wrap:pretty}
+.question{font-size:clamp(19px,1.6vw,24px);letter-spacing:-.025em;line-height:1.32;color:var(--ink);margin:0 0 12px}
+.question+p{margin:0}
+#roboarm dl{margin:26px 0}
+#roboarm dt{font-size:clamp(10px,.9vw,12px);letter-spacing:.35px}
+#roboarm dd{font-variant-numeric:tabular-nums}
+#roboarm table{font-variant-numeric:tabular-nums}
+#roboarm tbody tr:first-child{font-weight:700}
+#roboarm th,#roboarm td{padding:10px 6px}
+#roboarm caption{text-align:left;color:#515555;font-size:14px}
+#roboarm details p{font-size:16px}
+#roboarm details p:last-child{margin-bottom:0}
+dt{color:#626763;letter-spacing:.5px}
+dd{margin:4px 0;font-weight:600;font-size:23px;letter-spacing:-1px}
+summary{cursor:pointer;font-weight:bold;padding:10px 0}
+#stairs details p{font-size:16px;max-width:57ch}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:right;padding:8px 0}
+th:first-child,td:first-child{text-align:left}
+#about{padding:70px 0;align-items:start}
+#about p:first-child{margin-top:0}
+footer{padding:28px 0;font-size:14px;justify-content:space-between}
+@media(max-width:800px){
+header{min-height:60px}nav{font-size:14px;gap:20px}
+.hero,article,#about{grid-template-columns:100%;gap:32px;padding:42px 0}
+h1{font-size:clamp(40px,13.2vw,92px)}
+.hero{gap:20px}
+.hero .link{margin-top:20px}
+dl{gap:8px}dd{font-size:20px}
+}
+@media(max-width:420px){
+#roboarm dt{letter-spacing:0}
+#roboarm table{font-size:13px}
+#roboarm th,#roboarm td{padding:9px 3px}
+}
+@media(max-width:355px){
+#roboarm dl{flex-wrap:wrap;gap:14px}
+}
+</style>
+</head>
+<body id="top">
+<header>
+<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="mailto:grperry@cpp.edu">Contact</a></nav></header>
+<main>
+<section class="hero">
+<h1>Gabriel Perry</h1>
+<div>
+<p>I’m a passionate mechanical engineering student at Cal Poly Pomona with a particular interest in automotive, aerospace, and manufacturing engineering.</p>
+<a class="link" id="explore-projects" href="#work">Explore projects</a></div>
+</section>
+<section id="work" tabindex="-1" aria-labelledby="work-title"><h2 id="work-title">Selected projects</h2>
+<article id="roboarm">
+<div class="gallery">
+  <div class="gallery-track" id="roboarm-images" role="region" aria-label="RoboArm V2 gallery" tabindex="0">
+    <figure>
+      <img src="assets/arm.webp" alt="RoboArm V2 desktop assembly with exposed wiring and gripper" loading="lazy">
+      <figcaption>Full assembly</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/wrist.webp" alt="RoboArm wrist showing wiring routes and actuator packaging" loading="lazy">
+      <figcaption>Wrist and wiring</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/jaw.webp" alt="Close-up of the gripper jaws and their linkage" loading="lazy">
+      <figcaption>Gripper detail</figcaption>
+    </figure>
+  </div>
+  <div class="gallery-controls" hidden>
+    <button type="button" aria-controls="roboarm-images" aria-label="Previous image in RoboArm V2 gallery" data-step="-1">← Previous</button>
+    <span class="gallery-count" aria-live="polite" aria-atomic="true">1 of 3</span>
+    <button type="button" aria-controls="roboarm-images" aria-label="Next image in RoboArm V2 gallery" data-step="1">Next →</button>
+  </div>
+</div>
+<div><span class="tag">Virtual prototype</span><h3>RoboArm V2</h3>
+<p class="question">How realistic can a robotic arm be designed and validated using only CAD, simulation, and engineering analysis without constructing a physical prototype?</p>
+<p>Over the summer, I developed a desktop robotic arm to answer that question. I used Blender, Onshape, SimScale, and Python scripting to sharpen my design and analysis skills as an aspiring engineer.</p>
+<dl>
+  <div><dt>Target payload</dt><dd>1.5 lb</dd></div>
+  <div><dt>Reach</dt><dd>12 in</dd></div>
+  <div><dt>Peak shoulder speed</dt><dd>38.8°/s</dd></div>
+</dl>
+<details><summary>Torque study</summary>
+<p>In Blender, I ran a Python script that recorded each joint’s angle 60 times per second. From that data, I calculated angular speed and acceleration. The simulated shoulder motion peaked at 38.8°/s.</p>
+<p>I combined the torque required for peak acceleration with the torque needed to resist gravity. To help bridge the gap between the simulation and a physical prototype, I added a 20% allowance for uncertainty. The model left out effects like joint friction and cable drag, which could increase the torque required in practice.</p>
+<p>For each joint, I compared that estimate with the manufacturer’s <strong>continuous torque rating</strong> — the torque the gearhead can sustain under its specified operating conditions.</p>
+<table>
+<caption>Joint torque (lbf·in)</caption>
+<thead><tr><th scope="col">Joint</th><th scope="col">Required</th><th scope="col">Continuous rating</th></tr></thead>
+<tbody><tr><td>Lower shoulder</td><td>58.4</td><td>88.5</td></tr><tr><td>Upper shoulder</td><td>39.9</td><td>88.5</td></tr><tr><td>Elbow</td><td>21.2</td><td>32.7</td></tr><tr><td>Wrist</td><td>7.74</td><td>32.7</td></tr></tbody></table>
+<p>The lower shoulder came closest to its limit, using 66% of its rated torque in the model. I’d still need a physical prototype to verify the 1.5 lb payload in motion.</p>
+</details></div></article>
+<article id="stairs">
+<div class="gallery">
+  <div class="gallery-track" id="stairs-images" role="region" aria-label="stair-climbing wheelchair attachment gallery" tabindex="0">
+    <figure>
+      <img src="assets/tracks.webp" alt="Tracked base with a hinged upper mount and four coilovers" loading="lazy">
+      <figcaption>Full assembly</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/coilovers.jpg" alt="Side view of the hinged center link with a coilover on each side" loading="lazy">
+      <figcaption>Hinged mount and coilovers</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/axle.webp" alt="Underside view with the main axle marked in red and the front axle in green" loading="lazy">
+      <figcaption>Drivetrain and axle layout</figcaption>
+    </figure>
+  </div>
+  <div class="gallery-controls" hidden>
+    <button type="button" aria-controls="stairs-images" aria-label="Previous image in stair-climbing wheelchair attachment gallery" data-step="-1">← Previous</button>
+    <span class="gallery-count" aria-live="polite" aria-atomic="true">1 of 3</span>
+    <button type="button" aria-controls="stairs-images" aria-label="Next image in stair-climbing wheelchair attachment gallery" data-step="1">Next →</button>
+  </div>
+</div>
+<div><span class="tag">Class project</span><h3>Stair-climbing wheelchair attachment</h3>
+<p class="question">For us, the hardest part of getting a wheelchair up stairs was figuring out how to keep it stable.</p>
+<p>In my mechanical design class at Cal Poly Pomona, I led a small group that designed a tracked attachment for a standard wheelchair. Our goal was to keep the chair closer to level as the base tilted to follow the stairs.</p>
+<dl><div><dt>Design load</dt><dd>215 lbf</dd></div><div><dt>Stair angle</dt><dd>26.57°</dd></div><div><dt>Coilovers</dt><dd>4</dd></div></dl>
+<details><summary>Stability analysis</summary>
+<p>I chose progressive springs so the hinged mount could turn as the tracked base tilted on the stairs. The outer springs start soft to let the hinge move, then stiffen in stages to provide most of the torque that resists the tilt.</p>
+<p>As one pair of coilovers compresses, the opposite pair extends. That extension compresses smaller rebound springs inside those coilovers, adding a restoring moment on that side too.</p>
+<p>At our target 15° link tilt relative to the base, the preliminary spring rates nearly balanced the estimated 660 lbf·in moment from the chair and rider. The next step is to check whether the internal springs can compress about 1.1 in before their coils touch.</p>
+<p>These calculations cover the mount’s tilt. We haven’t tested the full assembly for tipping or validated it for carrying a rider.</p>
+</details>
+<details><summary>Drivetrain</summary>
+<p>We proposed a gear reduction of about 174:1 for the main axle and 520:1 for the front axle. The extra reduction gives the front axle more torque at a lower speed to help the attachment climb each step.</p>
+<p>Our proposed next step was to test whether a scale prototype could climb a 26.57° staircase under its own power.</p>
+</details></div></article></section>
+<section id="about"><h2>About me</h2><div>
+<p>I developed a passion for engineering at an early age, participating in local robotics clubs and taking STEM-focused classes throughout middle and high school.</p>
+<p>I use Onshape and SolidWorks for CAD, Blender for motion studies, and Python and MATLAB for analysis. I’m eager for opportunities to broaden my experience and work toward my goal of becoming an engineer.</p>
+<a class="link" href="mailto:grperry@cpp.edu">Email me</a></div></section></main>
+<footer>Gabriel Perry <a href="#top">Back to top</a></footer>
+<script>
+const exploreProjects = document.getElementById('explore-projects');
+const projectSection = document.getElementById('work');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const scrollDuration = 1200;
+
+let stopActiveScroll;
+
+exploreProjects.addEventListener('click', (event) => {
+  if (event.defaultPrevented || event.button !== 0 || event.metaKey ||
+      event.ctrlKey || event.shiftKey || event.altKey || reduceMotion.matches) {
+    return;
+  }
+  event.preventDefault();
+  stopActiveScroll?.();
+
+  const start = window.scrollY;
+  const topMargin = parseFloat(getComputedStyle(projectSection).scrollMarginTop) || 0;
+  const destination = Math.max(0, start + projectSection.getBoundingClientRect().top - topMargin);
+
+  const interruption = new AbortController();
+  let frame;
+  let startedAt;
+
+  function stop() {
+    cancelAnimationFrame(frame);
+    interruption.abort();
+    stopActiveScroll = undefined;
+  }
+
+  function finish() {
+    stop();
+    if (location.hash !== exploreProjects.hash) {
+      history.pushState(null, '', exploreProjects.hash);
+    }
+    projectSection.focus({preventScroll: true});
+  }
+
+  function animate(timestamp) {
+    startedAt ??= timestamp;
+    const progress = Math.min((timestamp - startedAt) / scrollDuration, 1);
+    const eased = progress * progress * (3 - 2 * progress);
+    window.scrollTo({top: start + (destination - start) * eased, behavior: 'instant'});
+
+    if (progress < 1) {
+      frame = requestAnimationFrame(animate);
+    } else {
+      finish();
+    }
+  }
+
+  stopActiveScroll = stop;
+  for (const type of ['wheel', 'touchstart', 'keydown', 'popstate', 'hashchange']) {
+    window.addEventListener(type, stop, {passive: true, signal: interruption.signal});
+  }
+  frame = requestAnimationFrame(animate);
+});
+
+for (const gallery of document.querySelectorAll('.gallery')) {
+  const track = gallery.querySelector('.gallery-track');
+  const slides = [...track.querySelectorAll('figure')];
+  const controls = gallery.querySelector('.gallery-controls');
+  const count = controls.querySelector('.gallery-count');
+  const previous = controls.querySelector('[data-step="-1"]');
+  const next = controls.querySelector('[data-step="1"]');
+
+  const currentIndex = () => Math.round(track.scrollLeft / (track.clientWidth || 1));
+
+  function updateControls() {
+    const index = currentIndex();
+    const position = (index + 1) + ' of ' + slides.length;
+    if (count.textContent !== position) count.textContent = position;
+    previous.setAttribute('aria-disabled', index === 0);
+    next.setAttribute('aria-disabled', index === slides.length - 1);
+  }
+
+  function showImage(index) {
+    const target = Math.max(0, Math.min(index, slides.length - 1));
+    track.scrollTo({
+      left: track.clientWidth * target,
+      behavior: reduceMotion.matches ? 'instant' : 'smooth',
+    });
+  }
+
+  previous.addEventListener('click', () => showImage(currentIndex() - 1));
+  next.addEventListener('click', () => showImage(currentIndex() + 1));
+  track.addEventListener('scroll', updateControls, {passive: true});
+  track.addEventListener('keydown', (event) => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    showImage(currentIndex() + (event.key === 'ArrowLeft' ? -1 : 1));
+  });
+
+  updateControls();
+  controls.hidden = false;
+}
+</script>
+</body></html>
