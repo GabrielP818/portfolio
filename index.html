@@ -232,13 +232,13 @@ dl{gap:8px}dd{font-size:20px}
 <p class="question">How can a spacecraft interior door clear a hallway and still open when the power goes out?</p>
 <p>I worked on this spacecraft interior door in ME 2331, Introduction to Mechanical Design, at Cal Poly Pomona. It was the same course as my stair-climbing wheelchair attachment. The door’s narrow insulated panels follow a curved track so they can stow along the adjacent wall.</p>
 <dl>
-  <div><dt>Track turn</dt><dd>≈90°</dd></div>
+  <div><dt>Est. manual opening</dt><dd>≈10 s</dd></div>
   <div><dt>Drive inputs</dt><dd>2</dd></div>
   <div><dt>Selector travel</dt><dd>12 mm</dd></div>
 </dl>
 <details><summary>Powered drive and manual override</summary>
 <p>I designed a dual-input dog clutch to switch between the motor and an emergency handwheel. A mechanical lever moves a fork that slides a splined sleeve along the output shaft. The sleeve connects either input to the shaft, with neutral between them.</p>
-<p>Selecting the handwheel disconnects the motor. Each input hub rides on its own sealed ball bearing so it can rotate independently of the output shaft. A shoulder and removable cover locate the outer race, while two retaining rings locate the inner race on the shaft.</p>
+<p>Selecting the handwheel disconnects the motor. Our calculations estimate that turning the handwheel at 60 rpm opens the door in about 10 seconds. Each input hub rides on its own sealed ball bearing so it can rotate independently of the output shaft. A shoulder and removable cover locate the outer race, while two retaining rings locate the inner race on the shaft.</p>
 <p>I checked the CAD geometry at the motor, neutral, and manual positions and at 25 points across the 12 mm selector stroke. With the teeth aligned, the checks found no interference above 0.001 mm³. Shifting force under load and handwheel effort still need testing.</p>
 </details></div>
 </article>
