@@ -198,6 +198,14 @@ dl{gap:8px}dd{font-size:20px}
 <div class="gallery">
   <div class="gallery-track" id="space-door-images" role="region" aria-label="Space Door gallery" tabindex="0">
     <figure>
+      <img src="assets/clutch-exploded.webp" alt="Exploded CAD render showing both input hubs, the splined shaft, the sleeve, and the shift fork" loading="lazy">
+      <figcaption>Dual-input dog clutch, exploded view</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/clutch-section.webp" alt="Sectioned CAD view showing the hub bearing and axial retaining hardware" loading="lazy">
+      <figcaption>Hub bearing and retention, section view</figcaption>
+    </figure>
+    <figure>
       <img src="assets/space-door-drive.webp" alt="Exploded CAD view of the door drivetrain with gears, shafts, brackets, and an emergency handwheel" loading="lazy">
       <figcaption>Exploded drivetrain</figcaption>
     </figure>
@@ -208,16 +216,17 @@ dl{gap:8px}dd{font-size:20px}
   </div>
   <div class="gallery-controls" hidden>
     <button type="button" aria-controls="space-door-images" aria-label="Previous image in Space Door gallery" data-step="-1">← Previous</button>
-    <span class="gallery-count" aria-live="polite" aria-atomic="true">1 of 2</span>
+    <span class="gallery-count" aria-live="polite" aria-atomic="true">1 of 4</span>
     <button type="button" aria-controls="space-door-images" aria-label="Next image in Space Door gallery" data-step="1">Next →</button>
   </div>
 </div>
-<div><span class="tag">Mechanical design · Class concept</span><h3>Space Door</h3>
+<div><span class="tag">Class project</span><h3>Space Door</h3>
 <p class="question">How can a spacecraft interior door clear a hallway and still open when the power goes out?</p>
-<p>For a mechanical design class, I worked on a door made of narrow insulated panels that follow a curved track. The panels turn about 90° as the door opens, letting it stow along the adjacent wall.</p>
+<p>I worked on this spacecraft interior door in ME 2331, Introduction to Mechanical Design at Cal Poly Pomona, the same course as my stair-climbing wheelchair attachment. Narrow insulated panels follow a curved track. The panels turn about 90° as the door opens, letting it stow along the adjacent wall.</p>
 <details><summary>Powered drive and manual override</summary>
 <p>I designed a dual-input dog clutch to switch between the motor and an emergency handwheel. A mechanical lever moves a fork that slides a splined sleeve along the output shaft. The sleeve connects either input to the shaft, with neutral between them.</p>
-<p>Selecting the handwheel disconnects the motor so the operator can move the door without backdriving it. The CAD animation shows how the panels move. Shifting force under load and the handwheel effort still need to be verified.</p>
+<p>Selecting the handwheel disconnects the motor. Each input hub rides on its own sealed ball bearing so it can rotate independently of the output shaft. A shoulder and removable cover locate the outer race, while two retaining rings locate the inner race on the shaft.</p>
+<p>I checked the CAD geometry at the motor, neutral, and manual positions and at 25 points across the 12 mm selector stroke. With the teeth aligned, the checks found no interference above 0.001 mm³. Shifting force under load and handwheel effort still need testing.</p>
 </details></div>
 </article>
 </section>
