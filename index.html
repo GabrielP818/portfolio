@@ -44,7 +44,8 @@ article{padding:60px 0;grid-template-columns:47% 47%;align-items:start}
   scrollbar-width:thin;
 }
 .gallery-track figure{min-width:0;margin:0;scroll-snap-align:start}
-.gallery-track img{aspect-ratio:1.45}
+.gallery-track img,.gallery-track video{aspect-ratio:1.45}
+.gallery-track video{display:block;width:100%;object-fit:contain}
 .gallery-track figcaption{padding:8px 0;color:#515555;font-size:14px}
 .gallery-controls:not([hidden]){
   display:flex;
@@ -192,7 +193,34 @@ dl{gap:8px}dd{font-size:20px}
 <details><summary>Drivetrain</summary>
 <p>We proposed a gear reduction of about 174:1 for the main axle and 520:1 for the front axle. The extra reduction gives the front axle more torque at a lower speed to help the attachment climb each step.</p>
 <p>Our proposed next step was to test whether a scale prototype could climb a 26.57° staircase under its own power.</p>
-</details></div></article></section>
+</details></div></article>
+<article id="space-door">
+<div class="gallery">
+  <div class="gallery-track" id="space-door-images" role="region" aria-label="Space Door gallery" tabindex="0">
+    <figure>
+      <img src="assets/space-door-drive.webp" alt="Exploded CAD view of the door drivetrain with gears, shafts, brackets, and an emergency handwheel" loading="lazy">
+      <figcaption>Exploded drivetrain</figcaption>
+    </figure>
+    <figure>
+      <video controls muted playsinline preload="metadata" src="assets/space-door-motion.mp4" aria-label="CAD animation of the segmented door opening and closing along its curved track"></video>
+      <figcaption>Door motion along the curved track</figcaption>
+    </figure>
+  </div>
+  <div class="gallery-controls" hidden>
+    <button type="button" aria-controls="space-door-images" aria-label="Previous image in Space Door gallery" data-step="-1">← Previous</button>
+    <span class="gallery-count" aria-live="polite" aria-atomic="true">1 of 2</span>
+    <button type="button" aria-controls="space-door-images" aria-label="Next image in Space Door gallery" data-step="1">Next →</button>
+  </div>
+</div>
+<div><span class="tag">Mechanical design · Class concept</span><h3>Space Door</h3>
+<p class="question">How can a spacecraft interior door clear a hallway and still open when the power goes out?</p>
+<p>For a mechanical design class, I worked on a door made of narrow insulated panels that follow a curved track. The panels turn about 90° as the door opens, letting it stow along the adjacent wall.</p>
+<details><summary>Powered drive and manual override</summary>
+<p>I designed a dual-input dog clutch to switch between the motor and an emergency handwheel. A mechanical lever moves a fork that slides a splined sleeve along the output shaft. The sleeve connects either input to the shaft, with neutral between them.</p>
+<p>Selecting the handwheel disconnects the motor so the operator can move the door without backdriving it. The CAD animation shows how the panels move. Shifting force under load and the handwheel effort still need to be verified.</p>
+</details></div>
+</article>
+</section>
 <section id="about"><h2>About me</h2><div>
 <p>I developed a passion for engineering at an early age, participating in local robotics clubs and taking STEM-focused classes throughout middle and high school.</p>
 <p>I use Onshape and SolidWorks for CAD, Blender for motion studies, and Python and MATLAB for analysis. I’m eager for opportunities to broaden my experience and work toward my goal of becoming an engineer.</p>
