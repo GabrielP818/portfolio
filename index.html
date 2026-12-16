@@ -182,7 +182,7 @@ dl{gap:8px}dd{font-size:20px}
 </div>
 <div><span class="tag">Class project</span><h3>Stair-climbing wheelchair attachment</h3>
 <p class="question">For us, the hardest part of getting a wheelchair up stairs was figuring out how to keep it stable.</p>
-<p>In my mechanical design class at Cal Poly Pomona, I led a small group that designed a tracked attachment for a standard wheelchair. Our goal was to keep the chair closer to level as the base tilted to follow the stairs.</p>
+<p>In ME 2331, Introduction to Mechanical Design, at Cal Poly Pomona, I led a small group that designed a tracked attachment for a standard wheelchair. Our goal was to keep the chair closer to level as the base tilted to follow the stairs.</p>
 <dl><div><dt>Design load</dt><dd>215 lbf</dd></div><div><dt>Stair angle</dt><dd>26.57°</dd></div><div><dt>Coilovers</dt><dd>4</dd></div></dl>
 <details><summary>Stability analysis</summary>
 <p>I chose progressive springs so the hinged mount could turn as the tracked base tilted on the stairs. The outer springs start soft to let the hinge move, then stiffen in stages to provide most of the torque that resists the tilt.</p>
@@ -198,31 +198,44 @@ dl{gap:8px}dd{font-size:20px}
 <div class="gallery">
   <div class="gallery-track" id="space-door-images" role="region" aria-label="Space Door gallery" tabindex="0">
     <figure>
-      <img src="assets/clutch-exploded.webp" alt="Exploded CAD render showing both input hubs, the splined shaft, the sleeve, and the shift fork" loading="lazy">
-      <figcaption>Dual-input dog clutch, exploded view</figcaption>
+      <img src="assets/space-door-full.webp" alt="Complete spacecraft door with its curved track, drivetrain and handwheel" loading="lazy">
+      <figcaption>Full door assembly</figcaption>
     </figure>
     <figure>
-      <img src="assets/clutch-section.webp" alt="Sectioned CAD view showing the hub bearing and axial retaining hardware" loading="lazy">
-      <figcaption>Hub bearing and retention, section view</figcaption>
+      <img src="assets/space-door-gearbox.webp" alt="Door drivetrain showing the motor, gear train, selector lever and emergency handwheel" loading="lazy">
+      <figcaption>Gearbox and manual override</figcaption>
     </figure>
     <figure>
-      <img src="assets/space-door-drive.webp" alt="Exploded CAD view of the door drivetrain with gears, shafts, brackets, and an emergency handwheel" loading="lazy">
-      <figcaption>Exploded drivetrain</figcaption>
+      <img src="assets/space-door-clutch-assembly.webp" alt="Assembled dog clutch with two input gears, the sliding sleeve and shift fork" loading="lazy">
+      <figcaption>Dog clutch assembly</figcaption>
     </figure>
     <figure>
-      <video controls muted playsinline preload="metadata" src="assets/space-door-motion.mp4" aria-label="CAD animation of the segmented door opening and closing along its curved track"></video>
-      <figcaption>Door motion along the curved track</figcaption>
+      <img src="assets/space-door-clutch-exploded.webp" alt="Isometric exploded view showing the clutch shaft, sleeve, hubs, gears and bearings" loading="lazy">
+      <figcaption>Dog clutch, exploded isometric</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/space-door-clutch-side.webp" alt="Side view of the exploded clutch with its parts aligned along the output shaft" loading="lazy">
+      <figcaption>Dog clutch, exploded side view</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/space-door-clutch-hub.webp" alt="Close-up of one exploded clutch hub with its gear, bearing and retaining hardware" loading="lazy">
+      <figcaption>Clutch hub and bearing detail</figcaption>
     </figure>
   </div>
   <div class="gallery-controls" hidden>
     <button type="button" aria-controls="space-door-images" aria-label="Previous image in Space Door gallery" data-step="-1">← Previous</button>
-    <span class="gallery-count" aria-live="polite" aria-atomic="true">1 of 4</span>
+    <span class="gallery-count" aria-live="polite" aria-atomic="true">1 of 6</span>
     <button type="button" aria-controls="space-door-images" aria-label="Next image in Space Door gallery" data-step="1">Next →</button>
   </div>
 </div>
 <div><span class="tag">Class project</span><h3>Space Door</h3>
 <p class="question">How can a spacecraft interior door clear a hallway and still open when the power goes out?</p>
-<p>I worked on this spacecraft interior door in ME 2331, Introduction to Mechanical Design at Cal Poly Pomona, the same course as my stair-climbing wheelchair attachment. Narrow insulated panels follow a curved track. The panels turn about 90° as the door opens, letting it stow along the adjacent wall.</p>
+<p>I worked on this spacecraft interior door in ME 2331, Introduction to Mechanical Design, at Cal Poly Pomona. It was the same course as my stair-climbing wheelchair attachment. The door’s narrow insulated panels follow a curved track so they can stow along the adjacent wall.</p>
+<dl>
+  <div><dt>Track turn</dt><dd>≈90°</dd></div>
+  <div><dt>Drive inputs</dt><dd>2</dd></div>
+  <div><dt>Selector travel</dt><dd>12 mm</dd></div>
+</dl>
 <details><summary>Powered drive and manual override</summary>
 <p>I designed a dual-input dog clutch to switch between the motor and an emergency handwheel. A mechanical lever moves a fork that slides a splined sleeve along the output shaft. The sleeve connects either input to the shaft, with neutral between them.</p>
 <p>Selecting the handwheel disconnects the motor. Each input hub rides on its own sealed ball bearing so it can rotate independently of the output shaft. A shoulder and removable cover locate the outer race, while two retaining rings locate the inner race on the shaft.</p>
